@@ -21,7 +21,7 @@ export async function GET(req: NextRequest) {
         sub_title: "BNC 2026",
         description: "Bhima Night Carnival (BNC) 2026 adalah festival seni dan budaya tahunan SMA Negeri 1 Madiun.",
         isSoldOut: false,
-        location: "Gedung Olahraga Wilis Madiun",
+        location: "Menyusul",
         price: 35000,
         src: "https://sman1madiun.sch.id/wp-content/uploads/2024/10/logo-banner.png",
         ticket: 150,
